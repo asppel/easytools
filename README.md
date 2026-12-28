@@ -27,6 +27,5 @@ EasyTools — дополнение для AutoCAD с отдельным инте
 ## Ссылки
 
 - [Скачать актуальную версию (1.1.2)](https://github.com/asppel/easytools/releases/download/v1.1.2/EasyTools.Setup.1.1.2.exe)
-- [Файлы релиза в репозитории](./Releases/1.1.2)
+- [Файлы релизов](./Releases/1.1.2)
 - [Журнал изменений](./CHANGELOG.md)
-- [Проект на GitHub](https://github.com/asppel/easytools)
